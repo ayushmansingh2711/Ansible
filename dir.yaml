@@ -1,0 +1,13 @@
+---
+- name: file module
+  hosts: all 
+ 
+  tasks:
+  - name: creating file
+    file:
+      path: /tmp/newfile.txt
+      state: absent
+  - name: creating dir 
+    file:
+      path: /tmp/myfolder
+      state: directory

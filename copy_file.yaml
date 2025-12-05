@@ -1,0 +1,11 @@
+---
+- name: Copying file 
+  hosts: all
+  
+  tasks:
+  - name: copy file
+    copy:
+      src: /home/ubuntu/demo.txt
+      dest: /tmp/
+      mode: ugo=rw
+      backup: true

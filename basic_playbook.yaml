@@ -1,0 +1,9 @@
+---
+- name: first playbook
+  hosts: webserver
+
+  tasks:
+  - name: test connectivity
+    ping:
+  - name: "print output"
+    debug: msg="hello how are you"

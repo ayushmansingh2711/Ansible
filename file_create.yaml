@@ -1,0 +1,9 @@
+---
+- name: File creating
+  hosts: all 
+  
+  tasks:
+  - name: Creating a file 
+    file:
+      path: /tmp/myfile2.txt
+      state: absent
