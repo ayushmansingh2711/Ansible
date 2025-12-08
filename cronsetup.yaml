@@ -1,0 +1,15 @@
+---
+- name: Cron Setup
+  hosts: all
+  become: yes
+  tasks:
+    - name: add cron job
+      cron:
+        name: run script
+        minute: 30
+        hour: 15
+        day: 12
+        month: "*"
+        weekday: "*"
+        user: ubuntu
+        job: /tmp/script/test.sh
